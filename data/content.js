@@ -9,7 +9,7 @@
 window.SITE = {
   name: "Capri Wayne",
   school: "Harvard College",
-  bio: "History & Literature and Art, Film & Visual Studies @ Harvard College",
+  bio: "History & Literature, Film & Visual Studies, and Economics @ Harvard College",
   email: "caprity6@gmail.com",
   linkedin: "https://www.linkedin.com/in/capriwayne/",
   resume: "",   // e.g. "files/resume.pdf"; leave "" to hide
@@ -190,8 +190,7 @@ window.WORK = [
     gallery: [
       { src: "files/d3/ai-flip-composite.webp" },
       { src: "files/d3/ai-flip-speakers.webp" },
-      { src: "files/d3/ai-flip-illustration.webp" },
-      { src: "files/d3/sxsw-vote.webp" }
+      { src: "files/d3/ai-flip-illustration.webp" }
     ]
   },
   {
