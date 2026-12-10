@@ -263,6 +263,16 @@ window.WORK = [
     link: { label: "Watch on YouTube", url: "https://youtu.be/vxZLn8g_K_A" }
   },
   {
+    id: "archetype",
+    section: "video",
+    kind: "Film opening",
+    title: "Archetype",
+    date: "2023",
+    cover: "https://i.ytimg.com/vi/cVMXSdyy4NI/hqdefault.jpg",
+    video: { youtube: "https://www.youtube-nocookie.com/embed/cVMXSdyy4NI" },
+    link: { label: "Watch on YouTube", url: "https://youtu.be/cVMXSdyy4NI" }
+  },
+  {
     id: "holiday-gala",
     section: "video",
     kind: "Promo video",
