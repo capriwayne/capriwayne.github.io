@@ -210,6 +210,17 @@ window.WORK = [
 
   /* ---------------- Video (newest first) ---------------- */
   {
+    id: "faces-of-intelligence",
+    section: "video",
+    kind: "Desktop documentary",
+    title: "The Face(s) of Intelligence",
+    outlet: "TDM155AI · Media Production in the Age of AI",
+    date: "Dec 2026",
+    summary: "A desktop documentary, my final project for TDM155AI (Media Production in the Age of AI).",
+    cover: "files/video/faces-of-intelligence-cover.jpg",
+    video: { src: "files/video/faces-of-intelligence.mp4", poster: "files/video/faces-of-intelligence-poster.jpg" }
+  },
+  {
     id: "ai-at-harvard",
     section: "video",
     kind: "Video essay",
@@ -236,6 +247,7 @@ window.WORK = [
     title: "Echoes",
     outlet: "AFVS Sophomore Tutorial · Harvard",
     date: "Mar 2026",
+    summary: "First project for my Art, Film & Visual Studies Sophomore Tutorial at Harvard. Shot on Canon EOS 5D Mark IV.",
     cover: "https://i.ytimg.com/vi/tX1JmK7WzQc/hqdefault.jpg",
     video: { youtube: "https://www.youtube-nocookie.com/embed/tX1JmK7WzQc" },
     link: { label: "Watch on YouTube", url: "https://youtu.be/tX1JmK7WzQc" }
@@ -249,6 +261,18 @@ window.WORK = [
     date: "Jun 2025",
     summary: "Mock promotional video for Discovery SE Asia's social media.",
     video: { src: "files/video/palace-museum-promo.mp4", poster: "files/video/palace-poster.jpg" }
+  },
+  {
+    id: "butchers-square",
+    section: "video",
+    kind: "Short film",
+    title: "Butcher's Square",
+    outlet: "Film Association · Dreyfoos School of the Arts",
+    date: "2024",
+    summary: "The 2024 Collaborative Film, produced by the Film Association at Dreyfoos School of the Arts. I co-wrote the film and assisted with sound during production.",
+    cover: "https://i.ytimg.com/vi/FXj1lbXVNJ4/hqdefault.jpg",
+    video: { youtube: "https://www.youtube-nocookie.com/embed/FXj1lbXVNJ4" },
+    link: { label: "Watch on YouTube", url: "https://youtu.be/FXj1lbXVNJ4" }
   },
   {
     id: "schaf",
@@ -267,10 +291,25 @@ window.WORK = [
     section: "video",
     kind: "Film opening",
     title: "Archetype",
+    outlet: "AICE Media Studies",
     date: "2023",
+    summary: "My film opening project, created for AICE Media Studies.",
     cover: "https://i.ytimg.com/vi/cVMXSdyy4NI/hqdefault.jpg",
     video: { youtube: "https://www.youtube-nocookie.com/embed/cVMXSdyy4NI" },
-    link: { label: "Watch on YouTube", url: "https://youtu.be/cVMXSdyy4NI" }
+    link: { label: "Watch on YouTube", url: "https://youtu.be/cVMXSdyy4NI" },
+    links: [{ label: "Full course portfolio", url: "https://sites.google.com/stu.palmbeachschools.org/capriwayne/home" }]
+  },
+  {
+    id: "red",
+    section: "video",
+    kind: "Short film",
+    title: "Red",
+    outlet: "Dreyfoos School of the Arts",
+    date: "Apr 2022",
+    summary: "A short film I shot and edited at Dreyfoos School of the Arts.",
+    cover: "https://i.ytimg.com/vi/Rfmd8J8Mzvs/maxresdefault.jpg",
+    video: { watch: "https://youtu.be/Rfmd8J8Mzvs" },
+    link: { label: "Watch on YouTube", url: "https://youtu.be/Rfmd8J8Mzvs" }
   },
   {
     id: "holiday-gala",

@@ -356,6 +356,10 @@
     if (w.video && w.video.youtube) {
       media += `<div class="media"><iframe class="yt" src="${esc(w.video.youtube)}" title="${esc(w.title)}" allowfullscreen></iframe></div>`;
     }
+    if (w.video && w.video.watch) {
+      media += `<a class="media watch-out" href="${esc(w.video.watch)}" target="_blank" rel="noopener" aria-label="Watch ${esc(w.title)} on YouTube">
+        <img src="${esc(coverOf(w))}" alt=""><span class="play" aria-hidden="true"></span></a>`;
+    }
     (w.pdfs || []).forEach((p) => {
       media += `<figure class="media pdf-wrap">
         <object class="pdf" data="${esc(p.src)}#view=FitH" type="application/pdf" aria-label="${esc(p.label || w.title)}"></object>
@@ -379,7 +383,12 @@
         <h1>${esc(w.title)}</h1>
         ${(w.outlet || w.date) ? `<p class="detail-meta">${[w.outlet, w.date].filter(Boolean).map(esc).join(" · ")}</p>` : ""}
         ${w.summary ? `<p class="summary">${esc(w.summary)}</p>` : ""}
-        ${w.link && w.link.url ? `<a class="btn" href="${esc(w.link.url)}"${ext(w.link.url)}>${w.video ? ICON.play : ICON.anchor}${esc(w.link.label || "View")} ↗</a>` : ""}
+        ${(() => {
+          const ls = [w.link, ...(w.links || [])].filter((l) => l && l.url);
+          if (!ls.length) return "";
+          const btns = ls.map((l, i) => `<a class="btn${i ? " btn-ghost" : ""}" href="${esc(l.url)}"${ext(l.url)}>${i ? ICON.anchor : (w.video ? ICON.play : ICON.anchor)}${esc(l.label || "View")} ↗</a>`).join("");
+          return ls.length > 1 ? `<div class="btn-row">${btns}</div>` : btns;
+        })()}
         ${media}
         ${siblings.length > 1 ? `
           <a class="next" href="work.html?id=${encodeURIComponent(next.id)}">
