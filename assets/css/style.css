@@ -348,14 +348,6 @@ body[data-page="home"] .site-header { background: color-mix(in srgb, var(--bg) 6
 .home-waves path { animation: none; vector-effect: non-scaling-stroke; }
 .home-waves path:nth-child(2) { opacity: .55; }
 
-/* ============ Cursor: paper boat, anchor over links ============ */
-@media (hover: hover) and (pointer: fine) {
-  html, body { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg stroke-linejoin='round' stroke-linecap='round'%3E%3Cg fill='none' stroke='%23ffffff' stroke-width='4'%3E%3Cpath d='M16 3 L16 20 L5 20 Z'/%3E%3Cpath d='M17.5 7 L26 20 L17.5 20 Z'/%3E%3Cpath d='M2 21 L30 21 L25 28 L7 28 Z'/%3E%3C/g%3E%3Cpath d='M16 3 L16 20 L5 20 Z' fill='%23ffffff' stroke='%230b2340' stroke-width='1.6'/%3E%3Cpath d='M17.5 7 L26 20 L17.5 20 Z' fill='%23d7ecf4' stroke='%230b2340' stroke-width='1.6'/%3E%3Cpath d='M2 21 L30 21 L25 28 L7 28 Z' fill='%231d6fa5' stroke='%230b2340' stroke-width='1.6'/%3E%3C/g%3E%3C/svg%3E") 16 3, auto; }
-  a, button, [role="tab"], .g-item, summary, label[for] { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg stroke='%23ffffff' stroke-width='5'%3E%3Ccircle cx='16' cy='5.5' r='2.8'/%3E%3Cpath d='M16 8.3V28'/%3E%3Cpath d='M10.5 13h11'/%3E%3Cpath d='M5.5 19c1 5 5.2 9 10.5 9s9.5-4 10.5-9'/%3E%3Cpath d='M3.5 20.5l2-1.5 2 2'/%3E%3Cpath d='M28.5 20.5l-2-1.5-2 2'/%3E%3C/g%3E%3Cg stroke='%231d6fa5' stroke-width='2'%3E%3Ccircle cx='16' cy='5.5' r='2.8'/%3E%3Cpath d='M16 8.3V28'/%3E%3Cpath d='M10.5 13h11'/%3E%3Cpath d='M5.5 19c1 5 5.2 9 10.5 9s9.5-4 10.5-9'/%3E%3Cpath d='M3.5 20.5l2-1.5 2 2'/%3E%3Cpath d='M28.5 20.5l-2-1.5-2 2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 5, pointer; }
-  input, textarea, [contenteditable] { cursor: text; }
-  .lightbox, .lightbox::backdrop { cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='32' height='32' viewBox='0 0 32 32'%3E%3Cg fill='none' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg stroke='%23ffffff' stroke-width='5'%3E%3Ccircle cx='16' cy='5.5' r='2.8'/%3E%3Cpath d='M16 8.3V28'/%3E%3Cpath d='M10.5 13h11'/%3E%3Cpath d='M5.5 19c1 5 5.2 9 10.5 9s9.5-4 10.5-9'/%3E%3Cpath d='M3.5 20.5l2-1.5 2 2'/%3E%3Cpath d='M28.5 20.5l-2-1.5-2 2'/%3E%3C/g%3E%3Cg stroke='%231d6fa5' stroke-width='2'%3E%3Ccircle cx='16' cy='5.5' r='2.8'/%3E%3Cpath d='M16 8.3V28'/%3E%3Cpath d='M10.5 13h11'/%3E%3Cpath d='M5.5 19c1 5 5.2 9 10.5 9s9.5-4 10.5-9'/%3E%3Cpath d='M3.5 20.5l2-1.5 2 2'/%3E%3Cpath d='M28.5 20.5l-2-1.5-2 2'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E") 16 5, pointer; }
-}
-
 /* Click ripple */
 .ripple {
   position: fixed; z-index: 9999; pointer-events: none;
@@ -481,3 +473,5 @@ body[data-page="home"] .site-header { background: color-mix(in srgb, var(--bg) 6
 .note-close { font-size: 1rem; width: 22px; height: 22px; padding: 0; }
 .note-next:hover, .note-close:hover { background: var(--surface-2); color: var(--accent); }
 @media (prefers-reduced-motion: reduce) { .note-bubble, .note-text.unroll { animation: none; } }
+
+button, summary, label[for] { cursor: pointer; }
